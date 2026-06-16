@@ -1,5 +1,17 @@
-node_modules
+# Dependencies
+node_modules/
+
+# Environment
 .env
 .env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Frontend build artifacts (Vite)
 .vite
 dist
+
+# OS / editor
+.DS_Store
